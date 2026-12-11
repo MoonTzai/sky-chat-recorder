@@ -1,0 +1,108 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       SKY DAYLIGHT — Default Serene Light Theme (晨光云海 · 浅色默认)
+       ═══════════════════════════════════════════════════════════════════════ -->
+
+  <!-- Surfaces -->
+  <SolidColorBrush x:Key="BgCanvas" Color="#F5F7FB"/>
+  <SolidColorBrush x:Key="BgRail" Color="#ECF1F7"/>
+  <SolidColorBrush x:Key="BgSurface" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="BgSurfaceHover" Color="#F0F5FC"/>
+  <SolidColorBrush x:Key="BgSurfaceSelected" Color="#E3F2FA"/>
+  <SolidColorBrush x:Key="BgSurfaceElevated" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="BgInput" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="BgControlTrack" Color="#E3EAF3"/>
+  <SolidColorBrush x:Key="BgKeyCap" Color="#EBF1F8"/>
+  <SolidColorBrush x:Key="BorderKeyCap" Color="#C8D6E8"/>
+
+  <!-- Dock & Overlays -->
+  <SolidColorBrush x:Key="BgDock" Color="#F4F7FAFE"/>
+  <SolidColorBrush x:Key="BgDockLocked" Color="#D8F4F8FC"/>
+  <SolidColorBrush x:Key="BgDockHeader" Color="#EDF2F8"/>
+  <SolidColorBrush x:Key="BgDockFooter" Color="#EEF3F9"/>
+  <SolidColorBrush x:Key="BgDockDrawer" Color="#E7EEF6"/>
+  <SolidColorBrush x:Key="BgDockLockedRibbon" Color="#E8E4F3FB"/>
+  <SolidColorBrush x:Key="BorderDock" Color="#C3D3E6"/>
+  <SolidColorBrush x:Key="BorderDockLocked" Color="#992A86AE"/>
+  <SolidColorBrush x:Key="BgDropOverlay" Color="#EBF4F8FC"/>
+  <SolidColorBrush x:Key="BgToast" Color="#F7FFFFFF"/>
+
+  <!-- Borders -->
+  <SolidColorBrush x:Key="BorderSubtle" Color="#E1E8F2"/>
+  <SolidColorBrush x:Key="BorderDefault" Color="#CBD6E6"/>
+  <SolidColorBrush x:Key="BorderHover" Color="#9EB6D4"/>
+  <SolidColorBrush x:Key="BorderAccent" Color="#2C87B0"/>
+
+  <!-- Ink / Text -->
+  <SolidColorBrush x:Key="InkPrimary" Color="#182234"/>
+  <SolidColorBrush x:Key="InkSecondary" Color="#4C5E78"/>
+  <SolidColorBrush x:Key="InkMuted" Color="#7B8CA6"/>
+  <SolidColorBrush x:Key="InkOnPrimary" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="InkOnPrimaryMuted" Color="#DCF2FC"/>
+
+  <!-- Accents -->
+  <SolidColorBrush x:Key="AccentSky" Color="#1D7DA8"/>
+  <SolidColorBrush x:Key="AccentSkyStrong" Color="#2383AE"/>
+  <SolidColorBrush x:Key="AccentSkyHover" Color="#1B6E94"/>
+  <SolidColorBrush x:Key="AccentSkyPressed" Color="#155A7A"/>
+  <SolidColorBrush x:Key="AccentSkyDim" Color="#E4F4FB"/>
+  <SolidColorBrush x:Key="AccentSkyBorder" Color="#A3D4EA"/>
+
+  <SolidColorBrush x:Key="AccentMint" Color="#0E8870"/>
+  <SolidColorBrush x:Key="AccentMintDim" Color="#E3F7F2"/>
+  <SolidColorBrush x:Key="AccentMintBorder" Color="#9CDCCB"/>
+
+  <SolidColorBrush x:Key="AccentLavender" Color="#6B4EC4"/>
+  <SolidColorBrush x:Key="AccentLavenderDim" Color="#EFEBFB"/>
+  <SolidColorBrush x:Key="AccentLavenderBorder" Color="#CEC1F2"/>
+
+  <SolidColorBrush x:Key="AccentAmber" Color="#B06E12"/>
+  <SolidColorBrush x:Key="AccentAmberDim" Color="#FEF4E2"/>
+  <SolidColorBrush x:Key="AccentAmberBorder" Color="#ECCC95"/>
+
+  <SolidColorBrush x:Key="AccentRose" Color="#C73850"/>
+  <SolidColorBrush x:Key="AccentRoseDim" Color="#FDECEF"/>
+  <SolidColorBrush x:Key="AccentRoseBorder" Color="#F2BAC4"/>
+
+  <!-- Timeline Card Semantic Surfaces -->
+  <SolidColorBrush x:Key="BgCard" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="BorderCard" Color="#E2E9F2"/>
+  <SolidColorBrush x:Key="BgCardHover" Color="#F8FBFF"/>
+  <SolidColorBrush x:Key="BorderCardHover" Color="#B9CEE5"/>
+  <SolidColorBrush x:Key="BgCardSelected" Color="#EBF6FC"/>
+  <SolidColorBrush x:Key="BgCardError" Color="#FFF6F7"/>
+  <SolidColorBrush x:Key="BorderCardError" Color="#F1C1C9"/>
+  <SolidColorBrush x:Key="BgCardInterrupted" Color="#FFFBF2"/>
+  <SolidColorBrush x:Key="BorderCardInterrupted" Color="#EED8AC"/>
+  <SolidColorBrush x:Key="BgCardDuplicate" Color="#F9FAFC"/>
+  <SolidColorBrush x:Key="BorderCardDuplicate" Color="#E2D9C8"/>
+  <SolidColorBrush x:Key="BgCardLocked" Color="#B8FFFFFF"/>
+
+  <SolidColorBrush x:Key="BgOriginalStrip" Color="#F2F5FA"/>
+  <SolidColorBrush x:Key="BgGroupPill" Color="#FBF7EE"/>
+  <SolidColorBrush x:Key="BgGroupPillHover" Color="#F5EDD9"/>
+  <SolidColorBrush x:Key="BorderGroupPill" Color="#E6D6B5"/>
+  <SolidColorBrush x:Key="FgGroupPill" Color="#946722"/>
+  <SolidColorBrush x:Key="BgSourceManual" Color="#EEF2F8"/>
+  <SolidColorBrush x:Key="FgSourceManual" Color="#566782"/>
+  <SolidColorBrush x:Key="StripManual" Color="#B8C5D8"/>
+  <SolidColorBrush x:Key="BgBadgeNeutral" Color="#E9EFF7"/>
+
+  <!-- Controls -->
+  <SolidColorBrush x:Key="ToggleTrackOff" Color="#CBD5E4"/>
+  <SolidColorBrush x:Key="ToggleTrackOffBorder" Color="#B9C6D9"/>
+  <SolidColorBrush x:Key="ToggleThumbOff" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="ToggleTrackOn" Color="#169D82"/>
+  <SolidColorBrush x:Key="ToggleAmberOn" Color="#D6881A"/>
+  <SolidColorBrush x:Key="ToggleThumbOn" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="CheckMarkStroke" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="SliderTrackBg" Color="#D4DFEE"/>
+  <SolidColorBrush x:Key="SliderThumbFill" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="ScrollThumb" Color="#C4D0E0"/>
+  <SolidColorBrush x:Key="ScrollThumbHover" Color="#95AAC6"/>
+  <SolidColorBrush x:Key="SelectionBrush" Color="#B5DDF0"/>
+  <SolidColorBrush x:Key="DangerPressedBg" Color="#F9D5DC"/>
+
+</ResourceDictionary>

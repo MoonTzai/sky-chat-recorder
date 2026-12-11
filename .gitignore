@@ -1,0 +1,41 @@
+# Build products and development caches
+**/bin/
+**/obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+TestResults/
+*.trx
+*.log
+*.pdb
+/publish/
+/qa/
+
+# Private project material and internal handoffs
+/HANDOFF_SPEC.md
+/*HANDOFF*.md
+/.folderbridge.json
+/.folderbridge/
+/docs/private/
+
+# Runtime data, credentials, screenshots and exports
+**/data/
+**/sessions/
+**/screenshots/
+**/exports/
+**/logs/
+**/config.json
+**/config.json.bak
+*.json.bak
+*.json.deleted
+*.tmp
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.exe
+*.dll
